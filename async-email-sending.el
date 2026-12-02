@@ -235,7 +235,7 @@ sending the email even if `smtpmail-queue-mail' is non-nil."
               ;; Pass in the variable environment for smtpmail
               ,(async-inject-variables
                 "\\`\\(smtpmail\\|async-smtpmail\\|\\(user-\\)?mail\\)-\\|auth-sources\\|epg\\|nsm"
-                nil "\\`\\(mail-header-format-function\\|smtpmail-address-buffer\\|mail-mode-abbrev-table\\)")
+                nil "\\`\\(mail-header-format-function\\|smtpmail-address-buffer\\|mail-mode-abbrev-table\\|mail-extr-all-top-level-domains\\)")
               (run-hooks 'async-smtpmail-before-send-hook)
               (condition-case
                   e
